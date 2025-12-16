@@ -13,7 +13,7 @@ import torch
 def save_checkpoint(
     model,
     detector,
-    optimizer: Optional[torch.optim.Optimizer],get_sinusoidal_encoding
+    optimizer: Optional[torch.optim.Optimizer],
     epoch: int,
     metrics: Dict[str, float],
     save_dir: Union[str, Path],
