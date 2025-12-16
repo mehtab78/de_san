@@ -1,0 +1,60 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "desan"
+version = "1.0.0"
+description = "Dynamic Event-Aware Sentiment Adaptation Network for cryptocurrency sentiment analysis"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+    {name = "DE-SAN Research Team"}
+]
+keywords = [
+    "nlp",
+    "sentiment-analysis",
+    "cryptocurrency",
+    "bitcoin",
+    "transformers",
+    "adapter",
+    "pytorch",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "torch>=2.0.0",
+    "transformers>=4.30.0",
+    "scikit-learn>=1.3.0",
+    "numpy>=1.24.0",
+    "scipy>=1.10.0",
+    "tqdm>=4.65.0",
+]
+
+[project.optional-dependencies]
+viz = ["matplotlib>=3.7.0"]
+dev = ["pytest>=7.0.0", "black>=23.0.0", "isort>=5.12.0"]
+
+[project.urls]
+Repository = "https://github.com/username/de-san"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["desan*"]
+
+[tool.black]
+line-length = 88
+target-version = ["py39", "py310", "py311"]
+
+[tool.isort]
+profile = "black"
+line_length = 88

@@ -1,0 +1,39 @@
+# Byte-compiled
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution
+dist/
+build/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Results (optional - may want to keep for reproducibility)
+# results/
+# checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Model weights
+*.pt
+*.pkl
+*.bin
+
+# Logs
+*.log
